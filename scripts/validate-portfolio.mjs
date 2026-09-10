@@ -80,6 +80,7 @@ mustInclude('href="/projects/role-junino.html"', 'role junino project detail lin
 mustInclude('href="/projects/researchnova.html"', 'research nova project detail link');
 mustInclude('href="/projects/rag-chatbot.html"', 'rag chatbot project detail link');
 mustInclude('href="/privacidade.html"', 'privacy policy footer link');
+mustInclude('href="/terms.html"', 'terms of service footer link');
 
 for (const file of [
   'public/projects/ecommerce-platform.html',
@@ -102,7 +103,8 @@ for (const file of [
   'public/robots.txt',
   'public/sitemap.xml',
   'public/llms.txt',
-  'public/privacidade.html'
+  'public/privacidade.html',
+  'public/terms.html'
 ]) {
   assert.ok(existsSync(file), `${file} should exist`);
 }
@@ -127,11 +129,18 @@ mustInclude('https://ojuara.com/projects/role-junino.html', 'role junino sitemap
 mustInclude('https://ojuara.com/projects/researchnova.html', 'research nova sitemap URL', sitemap);
 mustInclude('https://ojuara.com/projects/rag-chatbot.html', 'rag chatbot sitemap URL', sitemap);
 mustInclude('https://ojuara.com/privacidade.html', 'privacy policy sitemap URL', sitemap);
+mustInclude('https://ojuara.com/terms.html', 'terms of service sitemap URL', sitemap);
 
 const privacy = readFileSync('public/privacidade.html', 'utf8');
 mustInclude('<link rel="canonical" href="https://ojuara.com/privacidade.html">', 'privacy canonical URL', privacy);
 mustInclude('Google API Services User Data Policy', 'privacy Google API policy reference', privacy);
 mustInclude('Limited Use', 'privacy limited use disclosure', privacy);
+mustInclude('href="/terms.html"', 'privacy page terms cross-link', privacy);
+
+const terms = readFileSync('public/terms.html', 'utf8');
+mustInclude('<link rel="canonical" href="https://ojuara.com/terms.html">', 'terms canonical URL', terms);
+mustInclude('Google API Services User Data Policy', 'terms Google API policy reference', terms);
+mustInclude('href="/privacidade.html"', 'terms page privacy cross-link', terms);
 
 for (const projectPage of [
   'public/projects/ecommerce-platform.html',
