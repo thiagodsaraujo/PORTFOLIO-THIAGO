@@ -79,6 +79,7 @@ mustInclude('href="/projects/ecommerce-platform.html"', 'ecommerce project detai
 mustInclude('href="/projects/role-junino.html"', 'role junino project detail link');
 mustInclude('href="/projects/researchnova.html"', 'research nova project detail link');
 mustInclude('href="/projects/rag-chatbot.html"', 'rag chatbot project detail link');
+mustInclude('href="/privacidade.html"', 'privacy policy footer link');
 
 for (const file of [
   'public/projects/ecommerce-platform.html',
@@ -100,7 +101,8 @@ for (const file of [
   'public/favicon.svg',
   'public/robots.txt',
   'public/sitemap.xml',
-  'public/llms.txt'
+  'public/llms.txt',
+  'public/privacidade.html'
 ]) {
   assert.ok(existsSync(file), `${file} should exist`);
 }
@@ -124,6 +126,12 @@ mustInclude('https://ojuara.com/projects/ecommerce-platform.html', 'ecommerce si
 mustInclude('https://ojuara.com/projects/role-junino.html', 'role junino sitemap URL', sitemap);
 mustInclude('https://ojuara.com/projects/researchnova.html', 'research nova sitemap URL', sitemap);
 mustInclude('https://ojuara.com/projects/rag-chatbot.html', 'rag chatbot sitemap URL', sitemap);
+mustInclude('https://ojuara.com/privacidade.html', 'privacy policy sitemap URL', sitemap);
+
+const privacy = readFileSync('public/privacidade.html', 'utf8');
+mustInclude('<link rel="canonical" href="https://ojuara.com/privacidade.html">', 'privacy canonical URL', privacy);
+mustInclude('Google API Services User Data Policy', 'privacy Google API policy reference', privacy);
+mustInclude('Limited Use', 'privacy limited use disclosure', privacy);
 
 for (const projectPage of [
   'public/projects/ecommerce-platform.html',

@@ -2445,6 +2445,17 @@ section {
   margin: 0;
 }
 
+.footer-minimal a {
+  color: var(--text-primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.2s ease;
+}
+
+.footer-minimal a:hover {
+  color: var(--primary-color);
+}
+
 /* Blog Styles */
 .blog-header {
   background: linear-gradient(135deg, var(--bg-secondary) 0%, var(--bg-tertiary) 100%);
