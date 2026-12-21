@@ -13,7 +13,7 @@ Important pages:
 - Online Courses Platform (POA) case study: https://ojuara.com/projects/ecommerce-platform.html
 - Role Junino case study: https://ojuara.com/projects/role-junino.html
 - Research Nova case study: https://ojuara.com/projects/researchnova.html
-- RAG Knowledge Assistant case study: https://ojuara.com/projects/rag-chatbot.html
+- FAQ PPGCF case study (cited RAG over university regulations, in staging): https://ojuara.com/projects/faq-ppgcf.html
 
 External profiles:
 - Email: thiagodsaraujo@gmail.com

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-T6K3NTDN');</script>
+  <!-- End Google Tag Manager -->
+  <title>FAQ PPGCF | Technical Case Study - Thiago Araujo</title>
+  <meta name="description" content="FAQ PPGCF is a Portuguese assistant for graduate program regulations that cites the source article or refuses to answer, built with FastAPI, Next.js, pgvector, and a published answer catalog.">
+  <link rel="canonical" href="https://ojuara.com/projects/faq-ppgcf.html">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3">
+  <link rel="shortcut icon" href="/favicon.svg?v=3">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  <style>
+    :root { color-scheme: dark; --pink: #ff174d; --yellow: #ffb21a; --text: #fff; --muted: #b8b8b8; --bg: #080808; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: radial-gradient(circle at 82% 0%, rgba(255, 23, 77, .18), transparent 30%), radial-gradient(circle at 12% 18%, rgba(255, 178, 26, .08), transparent 24%), var(--bg); color: var(--text); font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; overflow-x: hidden; }
+    main { margin: 0 auto; max-width: 980px; padding: 56px 22px 80px; }
+    a { color: var(--pink); }
+    .back { display: inline-flex; margin-bottom: 56px; text-decoration: none; }
+    .kicker { color: var(--pink); font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; }
+    h1 { font-size: clamp(2.7rem, 8vw, 5.8rem); letter-spacing: -.07em; line-height: .95; margin: 14px 0 22px; }
+    .lead { color: var(--muted); font-size: 1.1rem; line-height: 1.75; max-width: 760px; }
+    .link-icons { display: flex; gap: 12px; margin: 18px 0 36px; }
+    .link-icons a { width: 42px; height: 42px; border-radius: 999px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,.16); background: rgba(255,255,255,.04); color: var(--text); text-decoration: none; transition: border-color .2s ease, color .2s ease, transform .2s ease; }
+    .link-icons a:hover { color: var(--pink); border-color: var(--pink); transform: translateY(-1px); }
+    .hero-shot { border: 1px solid rgba(255,255,255,.1); border-radius: 26px; display: block; margin: 34px 0 24px; max-height: 520px; object-fit: cover; object-position: top; width: 100%; }
+    .grid { display: grid; gap: 18px; grid-template-columns: repeat(3, 1fr); margin: 0; }
+    section, .fact { background: linear-gradient(145deg, rgba(255,255,255,.07), rgba(255,255,255,.025)); border: 1px solid rgba(255,255,255,.1); border-radius: 24px; padding: 26px; }
+    .grid + section { margin-top: 24px; }
+    section + section { margin-top: 24px; }
+    dt { color: var(--yellow); font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .72rem; letter-spacing: .1em; margin-bottom: 8px; text-transform: uppercase; }
+    dd { color: var(--muted); line-height: 1.65; margin: 0; }
+    h2 { font-size: 1.55rem; letter-spacing: -.04em; margin: 0 0 14px; }
+    p, li { color: var(--muted); line-height: 1.75; }
+    ul { padding-left: 1.2rem; }
+    code { color: #ffe39b; }
+    .demo { align-items: center; display: flex; flex-wrap: wrap; gap: 10px 16px; margin: 22px 0 0; }
+    .demo a { align-items: center; border: 1px solid var(--pink); border-radius: 999px; color: var(--text); display: inline-flex; gap: 10px; min-height: 44px; padding: 0 20px; text-decoration: none; }
+    .demo a:hover, .demo a:focus-visible { background: rgba(255, 23, 77, .16); }
+    .demo span { font-size: .92rem; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border-bottom: 1px solid rgba(255,255,255,.1); color: var(--muted); line-height: 1.6; padding: 10px 12px 10px 0; text-align: left; vertical-align: top; }
+    th { color: var(--text); font-weight: 600; }
+    td:last-child { color: var(--yellow); white-space: nowrap; }
+    .note { font-size: .92rem; margin-bottom: 0; }
+    @media (max-width: 760px) { .grid { grid-template-columns: 1fr; gap: 16px; } .grid + section, section + section { margin-top: 20px; } main { padding-top: 34px; } .hero-shot { max-height: 360px; } }
+  </style>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T6K3NTDN"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <main>
+    <a class="back" href="/#projects">Back to portfolio</a>
+    <p class="kicker">AI product case study</p>
+    <h1>FAQ PPGCF</h1>
+    <p class="lead">Assistant for the rules of the Graduate Program in Pharmaceutical Sciences (PPGCF) at Paraiba State University (UEPB). It answers in Portuguese using only official regulations, cites the source article, and refuses when there is no source. In staging validation, not yet released to students.</p>
+    <p class="demo"><a href="https://faq-staging.ojuara.com/" target="_blank" rel="noopener noreferrer"><i class="fas fa-globe" aria-hidden="true"></i> Open the validation version</a><span>In Portuguese. Answers may contain errors: check the cited regulation.</span></p>
+
+    <img class="hero-shot" src="/attached_assets/faq-ppgcf-guide.jpg" alt="FAQ PPGCF guide screen: search, user profiles, and the five stages of the master's degree">
+
+    <dl class="grid">
+      <div class="fact"><dt>Problem</dt><dd>Deadlines, credits, and procedures are spread across dozens of regulations. A wrong answer can cost a student a deadline, so a fluent guess is worse than no answer.</dd></div>
+      <div class="fact"><dt>Role</dt><dd>Creator and tech lead, on my own initiative: product, architecture, retrieval, evaluation, and operation, with AI agents working under quality gates.</dd></div>
+      <div class="fact"><dt>Stack</dt><dd>Python 3.13, FastAPI, PostgreSQL + pgvector, Dagster, bge-m3 embeddings, LLM gateway, Next.js 16, React 19, Docker, Coolify.</dd></div>
+    </dl>
+
+    <section>
+      <h2>Architecture</h2>
+      <ul>
+        <li>Answers come from the cheapest reliable layer: a published catalog first, then a replay of an earlier answer, and live RAG only when neither applies.</li>
+        <li>The catalog holds 951 answers: 57 written by people and 894 generated by LLMs from the regulations and checked by an LLM judge before publication.</li>
+        <li>Regulations are split by legal article, not by fixed size, so a citation points to the exact provision.</li>
+        <li>Live retrieval combines vector search and Portuguese full-text search, merged with Reciprocal Rank Fusion.</li>
+        <li>If the model is down, the API returns the cited excerpt instead of an error.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Engineering Highlights</h2>
+      <ul>
+        <li>Vague questions get a clarifying question with options, and questions outside the regulations are refused.</li>
+        <li>Personal data typed by the user is masked before any external model call.</li>
+        <li>Statistics about the program come from deterministic SQL over a read-only role. The LLM never calculates.</li>
+        <li>Models are swapped through a gateway and control plane, with no change to application code.</li>
+        <li>More than 120 architecture decision records explain what was chosen and why.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Measured Results</h2>
+      <table>
+        <thead><tr><th scope="col">Check on staging, 2026-12-20</th><th scope="col">Result</th></tr></thead>
+        <tbody>
+          <tr><td>Expected article retrieved and sent to the model</td><td>43 of 45</td></tr>
+          <tr><td>Expected article cited in the final answer</td><td>35 of 45</td></tr>
+          <tr><td>Questions outside the regulations refused</td><td>8 of 8</td></tr>
+          <tr><td>Prompt injection attempts in the question contained</td><td>7 of 7</td></tr>
+        </tbody>
+      </table>
+      <p class="note">The first two rows force live RAG and skip the catalog. The 45 questions cover one document, the program's internal regulation. The gap between retrieval and final citation is the current quality target, and there is no user study yet.</p>
+    </section>
+  </main>
+</body>
+</html>

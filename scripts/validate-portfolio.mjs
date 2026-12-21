@@ -78,7 +78,8 @@ mustInclude('Outcome', 'project outcome label');
 mustInclude('href="/projects/ecommerce-platform.html"', 'ecommerce project detail link');
 mustInclude('href="/projects/role-junino.html"', 'role junino project detail link');
 mustInclude('href="/projects/researchnova.html"', 'research nova project detail link');
-mustInclude('href="/projects/rag-chatbot.html"', 'rag chatbot project detail link');
+mustInclude('href="/projects/faq-ppgcf.html"', 'faq ppgcf project detail link');
+mustNotInclude('href="/projects/rag-chatbot.html"', 'retired generic rag card link');
 mustInclude('href="/privacidade.html"', 'privacy policy footer link');
 mustInclude('href="/terms.html"', 'terms of service footer link');
 
@@ -86,6 +87,7 @@ for (const file of [
   'public/projects/ecommerce-platform.html',
   'public/projects/role-junino.html',
   'public/projects/researchnova.html',
+  'public/projects/faq-ppgcf.html',
   'public/projects/rag-chatbot.html',
   'public/bio/index.html',
   'public/bio/bio.css',
@@ -99,6 +101,7 @@ for (const file of [
   'public/bio/go/role-junino/index.html',
   'public/attached_assets/bio-profile-test.jpg',
   'public/attached_assets/researchnova-home-full.png',
+  'public/attached_assets/faq-ppgcf-guide.jpg',
   'public/favicon.svg',
   'public/robots.txt',
   'public/sitemap.xml',
@@ -127,7 +130,16 @@ mustInclude('https://ojuara.com/bio', 'bio sitemap URL', sitemap);
 mustInclude('https://ojuara.com/projects/ecommerce-platform.html', 'ecommerce sitemap URL', sitemap);
 mustInclude('https://ojuara.com/projects/role-junino.html', 'role junino sitemap URL', sitemap);
 mustInclude('https://ojuara.com/projects/researchnova.html', 'research nova sitemap URL', sitemap);
-mustInclude('https://ojuara.com/projects/rag-chatbot.html', 'rag chatbot sitemap URL', sitemap);
+mustInclude('https://ojuara.com/projects/faq-ppgcf.html', 'faq ppgcf sitemap URL', sitemap);
+mustNotInclude('https://ojuara.com/projects/rag-chatbot.html', 'redirected rag chatbot sitemap URL', sitemap);
+
+const ragRedirect = readFileSync('public/projects/rag-chatbot.html', 'utf8');
+mustInclude('url=/projects/faq-ppgcf.html', 'rag chatbot redirect to faq ppgcf', ragRedirect);
+
+const faqPpgcf = readFileSync('public/projects/faq-ppgcf.html', 'utf8');
+mustInclude('<link rel="canonical" href="https://ojuara.com/projects/faq-ppgcf.html">', 'faq ppgcf canonical URL', faqPpgcf);
+mustInclude('not yet released', 'faq ppgcf release status', faqPpgcf);
+mustInclude('href="https://faq-staging.ojuara.com/"', 'faq ppgcf validation link', faqPpgcf);
 mustInclude('https://ojuara.com/privacidade.html', 'privacy policy sitemap URL', sitemap);
 mustInclude('https://ojuara.com/terms.html', 'terms of service sitemap URL', sitemap);
 
@@ -146,7 +158,7 @@ for (const projectPage of [
   'public/projects/ecommerce-platform.html',
   'public/projects/role-junino.html',
   'public/projects/researchnova.html',
-  'public/projects/rag-chatbot.html'
+  'public/projects/faq-ppgcf.html'
 ]) {
   const projectHtml = readFileSync(projectPage, 'utf8');
   mustInclude(gtmScriptId, `${projectPage} GTM container id`, projectHtml);
