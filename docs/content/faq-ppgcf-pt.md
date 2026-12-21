@@ -3,6 +3,7 @@
 > Assistente das normas do Programa de Pós-Graduação em Ciências Farmacêuticas (PPGCF) da UEPB.
 > **Papel:** criador e tech lead, por iniciativa própria.
 > **Estado em 2026-12-21:** em validação no staging, ainda não divulgado aos alunos.
+> **Versão em validação:** https://faq-staging.ojuara.com/
 
 ## O Problema
 

@@ -139,6 +139,7 @@ mustInclude('url=/projects/faq-ppgcf.html', 'rag chatbot redirect to faq ppgcf',
 const faqPpgcf = readFileSync('public/projects/faq-ppgcf.html', 'utf8');
 mustInclude('<link rel="canonical" href="https://ojuara.com/projects/faq-ppgcf.html">', 'faq ppgcf canonical URL', faqPpgcf);
 mustInclude('not yet released', 'faq ppgcf release status', faqPpgcf);
+mustInclude('href="https://faq-staging.ojuara.com/"', 'faq ppgcf validation link', faqPpgcf);
 mustInclude('https://ojuara.com/privacidade.html', 'privacy policy sitemap URL', sitemap);
 mustInclude('https://ojuara.com/terms.html', 'terms of service sitemap URL', sitemap);
 

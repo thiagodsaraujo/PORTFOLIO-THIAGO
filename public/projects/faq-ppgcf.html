@@ -40,6 +40,10 @@
     p, li { color: var(--muted); line-height: 1.75; }
     ul { padding-left: 1.2rem; }
     code { color: #ffe39b; }
+    .demo { align-items: center; display: flex; flex-wrap: wrap; gap: 10px 16px; margin: 22px 0 0; }
+    .demo a { align-items: center; border: 1px solid var(--pink); border-radius: 999px; color: var(--text); display: inline-flex; gap: 10px; min-height: 44px; padding: 0 20px; text-decoration: none; }
+    .demo a:hover, .demo a:focus-visible { background: rgba(255, 23, 77, .16); }
+    .demo span { font-size: .92rem; }
     table { border-collapse: collapse; width: 100%; }
     th, td { border-bottom: 1px solid rgba(255,255,255,.1); color: var(--muted); line-height: 1.6; padding: 10px 12px 10px 0; text-align: left; vertical-align: top; }
     th { color: var(--text); font-weight: 600; }
@@ -58,6 +62,7 @@
     <p class="kicker">AI product case study</p>
     <h1>FAQ PPGCF</h1>
     <p class="lead">Assistant for the rules of the Graduate Program in Pharmaceutical Sciences (PPGCF) at Paraiba State University (UEPB). It answers in Portuguese using only official regulations, cites the source article, and refuses when there is no source. In staging validation, not yet released to students.</p>
+    <p class="demo"><a href="https://faq-staging.ojuara.com/" target="_blank" rel="noopener noreferrer"><i class="fas fa-globe" aria-hidden="true"></i> Open the validation version</a><span>In Portuguese. Answers may contain errors: check the cited regulation.</span></p>
 
     <img class="hero-shot" src="/attached_assets/faq-ppgcf-guide.jpg" alt="FAQ PPGCF guide screen: search, user profiles, and the five stages of the master's degree">
 
